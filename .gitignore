@@ -1,0 +1,15 @@
+# Ignore environment and credential files that contain secrets
+.env
+Automatic_sent_Marketing_mail/.env
+Automatic_sent_Marketing_mail/client_secret.json
+client_secret.json
+
+# Python
+__pycache__/
+*.py[cod]
+
+# VS Code
+.vscode/
+
+# Logs
+*.log

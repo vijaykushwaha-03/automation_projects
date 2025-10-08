@@ -1,0 +1,102 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.fancy-border {
+  border-radius: 49% 51% 71% 29% / 39% 56% 44% 61% ;
+}
+
+@keyframes float-up {
+  0% {
+    transform: translateY(20%) scale(0.8) rotate(0deg);
+    opacity: 0;
+  }
+  25% {
+    opacity: 0.6;
+  }
+  50% {
+    transform: translateY(-10%) scale(1.05) rotate(8deg);
+    opacity: 0.9;
+  }
+  75% {
+    opacity: 0.5;
+  }
+  100% {
+    transform: translateY(-120%) scale(0.75) rotate(-6deg);
+    opacity: 0;
+  }
+}
+
+@keyframes heart-beat {
+  0%, 100% {
+    transform: scale(1);
+  }
+  25% {
+    transform: scale(1.12);
+  }
+  40% {
+    transform: scale(0.96);
+  }
+  60% {
+    transform: scale(1.08);
+  }
+  80% {
+    transform: scale(0.98);
+  }
+}
+
+@keyframes aurora-shift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes glow-pulse {
+  0%, 100% {
+    box-shadow: 0 15px 45px rgba(236, 72, 153, 0.35);
+  }
+  50% {
+    box-shadow: 0 20px 55px rgba(244, 114, 182, 0.55);
+  }
+}
+
+.floating-heart {
+  position: absolute;
+  pointer-events: none;
+  color: rgba(248, 113, 113, 0.8);
+  animation: float-up var(--duration, 13s) linear infinite;
+  filter: drop-shadow(0 0 12px rgba(244, 114, 182, 0.4));
+}
+
+.floating-heart--soft {
+  color: rgba(244, 114, 182, 0.6);
+  filter: drop-shadow(0 0 8px rgba(251, 191, 183, 0.35));
+}
+
+.heart-beating {
+  animation: heart-beat 2.8s ease-in-out infinite;
+}
+
+.glass-panel {
+  background: rgba(20, 15, 36, 0.68);
+  backdrop-filter: blur(18px);
+  border: 1px solid rgba(236, 72, 153, 0.15);
+  box-shadow: 0 30px 60px rgba(8, 7, 18, 0.45);
+  border-radius: 26px;
+}
+
+.love-gradient {
+  background: linear-gradient(120deg, rgba(76, 29, 149, 0.45), rgba(232, 121, 249, 0.35), rgba(239, 68, 68, 0.45));
+  background-size: 180% 180%;
+  animation: aurora-shift 12s ease-in-out infinite;
+}
+
+.glow-pulse {
+  animation: glow-pulse 5s ease-in-out infinite;
+}
